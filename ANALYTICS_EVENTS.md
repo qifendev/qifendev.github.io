@@ -58,7 +58,7 @@
 
 | 参数 | 类型 | 示例 | 说明 |
 |---|---|---|---|
-| `app_id` | string | `ishare`, `idownload`, `iscan`, `iplayer`, `idevice`（已上架）；`izip`, `idoc`, `ibook`, `inote`, `icamera`, `irecord`, `imedia`, `ispeed`, `icast`（待上架） | 从所在 App 卡片的 `.app-name` 自动提取（小写去符号） |
+| `app_id` | string | `ishare`, `idownload`, `iscan`, `iplayer`, `idevice`, `ispeed`, `irecord`（已上架）；`izip`, `idoc`, `ibook`, `inote`, `icamera`, `imedia`, `icast`（待上架） | 从所在 App 卡片的 `.app-name` 自动提取（小写去符号） |
 | `store` | string | `google_play` / `app_store` | 由链接域名判定 |
 | `language` | string | `zh-hans`, `en-us`, `ja`, `ar-sa` | 页面 `document.documentElement.lang` |
 | `to_language` / `from_language` | string | `zh-hant` / `en-us` | 语言切换前后 |
