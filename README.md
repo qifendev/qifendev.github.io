@@ -22,7 +22,7 @@
 ## 页面结构（2026-11-06）
 
 1. Hero
-2. **Our Apps** — 已上架 8 个（iShare / iDownload / iScan / iPlayer / iDevice / iSpeed / iRecord / iZip），带 Google Play / App Store 徽标。双端上架的 app（iDownload / iScan / iPlayer / iSpeed / iZip）同时显示两个徽标；仅有 Android 版的 app（iShare / iDevice / iRecord）`as: null`，显示 Google Play 徽标 + "Coming soon to App Store"。
+2. **Our Apps** — 已上架 8 个（iShare / iDownload / iScan / iPlayer / iDevice / iSpeed / iRecord / iZip），带 Google Play / App Store 徽标。双端上架的 app（iDownload / iScan / iPlayer / iSpeed / iRecord / iZip）同时显示两个徽标；仅有 Android 版的 app（iShare / iDevice）`as: null`，显示 Google Play 徽标 + "Coming soon to App Store"。
 3. **In the works** — 规划中 6 个本地工具，用 `badgeSoon` 显示「开发中」，**不生成假的商店链接**：
    `iDoc · iBook · iNote · iCamera · iMedia · iCast`
    卡片数据来自 `PLANNED` 数组；文案在 `I18N.<lang>.planned`（en / zh_Hans / zh_Hant 完整，其余语言回退英文），
