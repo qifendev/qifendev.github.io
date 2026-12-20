@@ -12,7 +12,7 @@
 
 | 目录 / 文件 | 用途 |
 |---|---|
-| `index.html` | 单页官网。内嵌 10 语言字典 `I18N`、`APPS`（已上架 8 个）、`PLANNED`（规划中 6 个）、`GLYPH`（内联 SVG 图标）、语言切换与卡片渲染。两个卡片区均为宽屏一行 3 个、900px 以下一行 2 个、640px 以下一行 1 个。 |
+| `index.html` | 单页官网。内嵌 10 语言字典 `I18N`、`APPS`（已上架 9 个）、`PLANNED`（规划中 5 个）、`GLYPH`（内联 SVG 图标）、语言切换与卡片渲染。Hero 顶部含 Google Play / App Store 开发者主页入口（`.dev-links`）。两个卡片区均为宽屏一行 3 个、900px 以下一行 2 个、640px 以下一行 1 个。 |
 | `images/` | 已上架 app 的图标（`ishare.png` 等）。规划中的 app 用内联 SVG，不占图片文件。 |
 | `config/<app>/latest.json` | **已废弃的旧远程配置**（广告频率、评分、维护/更新提示），app 已不再读取；保留仅为历史记录，新增 app 不必再建。配置改在 fast_sea 包内 `assets/config/remote_config.json`，改动必须发版。 |
 | `privacy/` | 隐私政策与服务条款 HTML（Play / App Store 上架必填）。 |
@@ -21,10 +21,10 @@
 
 ## 页面结构（2026-11-06）
 
-1. Hero
-2. **Our Apps** — 已上架 8 个（iShare / iDownload / iScan / iPlayer / iDevice / iSpeed / iRecord / iZip），带 Google Play / App Store 徽标。双端上架的 app（iDownload / iScan / iPlayer / iSpeed / iRecord / iZip）同时显示两个徽标；仅有 Android 版的 app（iShare / iDevice）`as: null`，显示 Google Play 徽标 + "Coming soon to App Store"。
-3. **In the works** — 规划中 6 个本地工具，用 `badgeSoon` 显示「开发中」，**不生成假的商店链接**：
-   `iDoc · iBook · iNote · iCamera · iMedia · iCast`
+1. Hero — 底部 `.dev-links` 两个开发者主页入口：Google Play 开发者页 `https://play.google.com/store/apps/dev?id=9043042089049457697`、App Store 开发者页 `https://apps.apple.com/us/developer/id6797698488`，文案键 `devLinksLabel` / `devLinksGp` / `devLinksAs`（覆盖 10 种语言）。
+2. **Our Apps** — 已上架 9 个（iShare / iDownload / iScan / iPlayer / iDevice / iSpeed / iRecord / iZip / iBook），带 Google Play / App Store 徽标。双端上架的 app（iDownload / iScan / iPlayer / iSpeed / iRecord / iZip）同时显示两个徽标；仅有 Android 版的 app（iShare / iDevice）显示 Google Play 徽标 + "Coming soon to App Store"；仅有 iOS 版的 app（iBook）`gp: null`，只显示 App Store 徽标。渲染逻辑按 `gp` / `as` 各自独立判断，避免 `href="null"` 坏链。
+3. **In the works** — 规划中 5 个本地工具，用 `badgeSoon` 显示「开发中」，**不生成假的商店链接**：
+   `iDoc · iNote · iCamera · iMedia · iCast`
    卡片数据来自 `PLANNED` 数组；文案在 `I18N.<lang>.planned`（en / zh_Hans / zh_Hant 完整，其余语言回退英文），
    区块标题 `plannedTitle` / `plannedSub` 覆盖全部 10 种语言。
 4. Connect / Footer

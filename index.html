@@ -166,6 +166,19 @@
       line-height: 1.6; color: var(--muted); font-weight: 400;
     }
     .hero-cta { margin-top: 36px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    /* developer store pages */
+    .dev-links { margin-top: 26px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+    .dev-links-label { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted-2); }
+    .dev-links-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .dev-link {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 10px 18px; border-radius: 999px;
+      background: var(--card); border: 1px solid var(--border); color: var(--text);
+      text-decoration: none; font-size: 0.9rem; font-weight: 600;
+      transition: all .25s; backdrop-filter: blur(10px);
+    }
+    .dev-link:hover { border-color: var(--border-hover); background: var(--card-hover); transform: translateY(-2px); }
+    .dev-link svg { width: 20px; height: 20px; flex-shrink: 0; }
     .btn {
       display: inline-flex; align-items: center; gap: 9px; text-decoration: none;
       padding: 14px 26px; border-radius: 999px; font-weight: 600; font-size: 0.98rem;
@@ -339,12 +352,25 @@
     <div class="hero-cta">
       <a class="btn btn-primary" href="#apps" data-i18n="heroCta">Explore the apps</a>
     </div>
+    <div class="dev-links reveal">
+      <span class="dev-links-label" data-i18n="devLinksLabel">Follow the developer</span>
+      <div class="dev-links-row">
+        <a class="dev-link" href="https://play.google.com/store/apps/dev?id=9043042089049457697" target="_blank" rel="noopener" title="Google Play developer page">
+          <svg viewBox='0 0 24 24'><path fill='#34A853' d='M3.6 1.8 13.2 12 3.6 22.2c-.4-.4-.6-.9-.6-1.6V3.4c0-.7.2-1.2.6-1.6z'/><path fill='#FFBC00' d='m17.6 7.4-4 2.3L9.9 6.1l4.4-2.5c.7-.4 1.6-.4 2.2 0l1.1.6c.5.3.7.9 0 1.3z'/><path fill='#EA4335' d='m17.6 16.6-1.1.6c-.7.4-1.5.4-2.2 0L9.9 14.9l3.7-3.6 4 2.3c.7.4.7 1 0 1.3z'/><path fill='#4285F4' d='m9.9 6.1 3.7 3.6-3.7 3.6L6.2 9.7 9.9 6.1z'/></svg>
+          <span data-i18n="devLinksGp">Google Play</span>
+        </a>
+        <a class="dev-link" href="https://apps.apple.com/us/developer/id6797698488" target="_blank" rel="noopener" title="App Store developer page">
+          <svg viewBox='0 0 24 24' fill='#fff'><path d='M16.4 12.7c0-2 1.6-3 1.7-3-1-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.3 0-2.6.8-3.3 2-1.4 2.4-.4 6 1 8 .7 1 1.4 2 2.5 2 1 0 1.3-.6 2.5-.6 1.2 0 1.5.6 2.5.6 1 0 1.7-1 2.4-2 .7-1.1 1-2.2 1-2.3-.1 0-2-.8-2-3.1zM14.5 6.3c.5-.7.9-1.6.8-2.5-.8 0-1.8.6-2.4 1.3-.5.6-1 1.5-.8 2.4.9.1 1.8-.5 2.4-1.2z'/></svg>
+          <span data-i18n="devLinksAs">App Store</span>
+        </a>
+      </div>
+    </div>
   </header>
 
   <section class="sec wrap" id="apps">
     <div class="sec-head reveal">
       <h2 data-i18n="appsTitle">Our Apps</h2>
-      <p data-i18n="appsSub">Eight apps, each doing one thing really well.</p>
+      <p data-i18n="appsSub">Nine apps, each doing one thing really well.</p>
     </div>
     <div class="grid" id="appsGrid"></div>
   </section>
@@ -352,7 +378,7 @@
   <section class="sec wrap" id="planned">
     <div class="sec-head reveal">
       <h2 data-i18n="plannedTitle">In the works</h2>
-      <p data-i18n="plannedSub">Six more local-first tools on the way. No accounts, no cloud required (unless you opt in).</p>
+      <p data-i18n="plannedSub">Five more local-first tools on the way. No accounts, no cloud required (unless you opt in).</p>
     </div>
     <div class="grid-3" id="plannedGrid"></div>
   </section>
@@ -397,14 +423,14 @@
         heroTitle: "Small apps, <span class='accent'>beautifully</span> made",
         heroSub: "A one-person studio crafting focused tools for sharing, downloading, scanning and streaming — no bloat, no clutter, just what you need.",
         heroCta: "Explore the apps",
-        appsTitle: "Our Apps", appsSub: "Eight apps, each doing one thing really well.",
+        devLinksLabel: "Follow the developer", devLinksGp: "Google Play", devLinksAs: "App Store",
+        appsTitle: "Our Apps", appsSub: "Nine apps, each doing one thing really well.",
         connectTitle: "Stay in touch", connectSub: "Follow the studio and reach out any time.",
         soon: "Coming soon to App Store",
         footer: "© 2026 qifen · Made with care",
-        plannedTitle: "In the works", plannedSub: "Six more local-first tools on the way. No accounts, no tracking — everything stays on your device.", plannedSoon: "In development",
+        plannedTitle: "In the works", plannedSub: "Five more local-first tools on the way. No accounts, no tracking — everything stays on your device.", plannedSoon: "In development",
         planned: {
           idoc: { tag: "Sheets, docs and PDF on hand", desc: "View and edit xls, xlsx, csv, docx, pptx, pdf and md with full-text search." },
-          ibook: { tag: "Shelf, reader and notes in one", desc: "Read EPUB, TXT, MD, PDF and CBZ offline with read-aloud, notes and progress." },
           inote: { tag: "Private notes on your device", desc: "Rich-text and to-do notes with tags and search — local and works offline." },
           icamera: { tag: "Capture, album and quick edits", desc: "Shoot, browse your album, view EXIF and crop or rotate — all on device." },
           imedia: { tag: "Cut, convert and compress", desc: "Trim video, convert audio and compress images — queued tasks, all local." },
@@ -418,7 +444,8 @@
           iscan: { tag: "Scan anything", desc: "Scan QR codes and barcodes instantly with your camera. Clean, quick, and refreshingly ad-light." },
           iplayer: { tag: "Video, audio, PiP & local", desc: "Play video and audio from URLs or local folders, with PiP and autoplay." },
           ispeed: { tag: "Measure your network", desc: "Download, upload, latency and jitter with history charts, plus Wi-Fi and connection details." },
-          irecord: { tag: "Record, waveform and playback", desc: "Record with a live waveform and timer; play back at speed on device." }
+          irecord: { tag: "Record, waveform and playback", desc: "Record with a live waveform and timer; play back at speed on device." },
+          ibook: { tag: "Shelf, reader and notes in one", desc: "Read EPUB, TXT, MD, PDF and CBZ offline with read-aloud, notes and progress." },
         },
       },
       zh_Hans: {
@@ -427,14 +454,14 @@
         heroTitle: "小而美，<span class='accent'>匠心</span>打造",
         heroSub: "一个人做的独立工作室，专注打造分享、下载、扫码与播放类工具——不臃肿、不杂乱，只给你真正需要的。",
         heroCta: "看看这些应用",
-        appsTitle: "我们的应用", appsSub: "八款应用，各自把一件事做到极致。",
+        devLinksLabel: "关注开发者", devLinksGp: "Google Play 开发者页", devLinksAs: "App Store 开发者页",
+        appsTitle: "我们的应用", appsSub: "九款应用，各自把一件事做到极致。",
         connectTitle: "保持联系", connectSub: "关注工作室，随时与我们交流。",
         soon: "App Store 即将上线",
         footer: "© 2026 qifen · 用心打造",
-        plannedTitle: "正在打磨", plannedSub: "六款新的本地工具正在路上。无需账号、不做追踪，数据只留在你自己的设备里。", plannedSoon: "开发中",
+        plannedTitle: "正在打磨", plannedSub: "五款新的本地工具正在路上。无需账号、不做追踪，数据只留在你自己的设备里。", plannedSoon: "开发中",
         planned: {
           idoc: { tag: "表格、文档、PDF 随身看", desc: "在手机上查看与编辑 xls、xlsx、csv、docx、pptx、pdf、md，支持全文搜索。" },
-          ibook: { tag: "书架、阅读与笔记一体", desc: "导入 EPUB、TXT、Markdown、PDF、CBZ 离线阅读，支持朗读、自动翻页、笔记与进度。" },
           inote: { tag: "富文本笔记，仅存本机", desc: "写富文本与待办笔记，支持标签与全文搜索，只存本机，离线也能用。" },
           icamera: { tag: "取景、相簿与基础修图", desc: "拍照、浏览相簿、查看 EXIF，还能裁剪旋转、做基础图片处理，全部本地完成。" },
           imedia: { tag: "剪辑、转码与压缩一体", desc: "在手机上剪辑视频、转换音频、压缩图片，任务排队执行，文件全程本地处理。" },
@@ -448,7 +475,8 @@
           iscan: { tag: "扫你所见", desc: "用相机即刻扫描二维码与条形码。干净、迅速，广告少得令人舒心。" },
           iplayer: { tag: "音视频 · 画中画 · 本地播放", desc: "播放链接、本地文件与文件夹，支持画中画、后台听与自动连播。" },
           ispeed: { tag: "给网络做个测量", desc: "下载、上传、延迟与抖动，配历史曲线，以及 Wi-Fi 与连接详情。" },
-          irecord: { tag: "录音、波形与倍速回放", desc: "随时录音，实时波形与计时，录音列表一键倍速播放，文件只留本机。" }
+          irecord: { tag: "录音、波形与倍速回放", desc: "随时录音，实时波形与计时，录音列表一键倍速播放，文件只留本机。" },
+          ibook: { tag: "书架、阅读与笔记一体", desc: "导入 EPUB、TXT、Markdown、PDF、CBZ 离线阅读，支持朗读、自动翻页、笔记与进度。" },
         },
       },
       zh_Hant: {
@@ -457,14 +485,14 @@
         heroTitle: "小而美，<span class='accent'>匠心</span>打造",
         heroSub: "一個人經營的獨立工作室，專注打造分享、下載、掃碼與播放類工具——不臃腫、不雜亂，只給你真正需要的。",
         heroCta: "看看這些應用",
-        appsTitle: "我們的應用", appsSub: "八款應用，各自把一件事做到極致。",
+        devLinksLabel: "關注開發者", devLinksGp: "Google Play 開發者頁", devLinksAs: "App Store 開發者頁",
+        appsTitle: "我們的應用", appsSub: "九款應用，各自把一件事做到極致。",
         connectTitle: "保持聯繫", connectSub: "關注工作室，隨時與我們交流。",
         soon: "App Store 即將上線",
         footer: "© 2026 qifen · 用心打造",
-        plannedTitle: "正在打磨", plannedSub: "六款新的本地工具正在路上。無須帳號、不做追蹤，資料只留在你自己的裝置裡。", plannedSoon: "開發中",
+        plannedTitle: "正在打磨", plannedSub: "五款新的本地工具正在路上。無須帳號、不做追蹤，資料只留在你自己的裝置裡。", plannedSoon: "開發中",
         planned: {
           idoc: { tag: "表格、文檔、PDF 隨身看", desc: "在手機上查看與編輯 xls、xlsx、csv、docx、pptx、pdf、md，支援全文搜尋。" },
-          ibook: { tag: "書架、閱讀與筆記一體", desc: "匯入 EPUB、TXT、Markdown、PDF、CBZ 離線閱讀，支援朗讀、自動翻頁、筆記與進度。" },
           inote: { tag: "豐富文字筆記，僅存本機", desc: "寫豐富文字與待辦筆記，支援標籤與全文搜尋，只存本機，離線也能用。" },
           icamera: { tag: "取景、相簿與基礎修圖", desc: "拍照、瀏覽相簿、查看 EXIF，還能裁切旋轉、做基礎圖片處理，全部本機完成。" },
           imedia: { tag: "剪輯、轉碼與壓縮一體", desc: "在手機上剪輯影片、轉換音頻、壓縮圖片，任務排隊執行，檔案全程本機處理。" },
@@ -478,7 +506,8 @@
           iscan: { tag: "掃你所見", desc: "用相機即刻掃描 QR Code 與條碼。乾淨、迅速，廣告少得令人舒心。" },
           iplayer: { tag: "影音 · 子母畫面 · 本機播放", desc: "播放連結、本機檔案與資料夾，支援子母畫面、背景聆聽與自動接續。" },
           ispeed: { tag: "給網路量一量", desc: "下載、上傳、延遲與抖動，搭配歷史曲線，以及 Wi-Fi 與連線資訊。" },
-          irecord: { tag: "錄音、波形與倍速回放", desc: "隨時錄音，實時波形與計時，錄音清單一鍵倍速播放，檔案只留本機。" }
+          irecord: { tag: "錄音、波形與倍速回放", desc: "隨時錄音，實時波形與計時，錄音清單一鍵倍速播放，檔案只留本機。" },
+          ibook: { tag: "書架、閱讀與筆記一體", desc: "匯入 EPUB、TXT、Markdown、PDF、CBZ 離線閱讀，支援朗讀、自動翻頁、筆記與進度。" },
         },
       },
       es: {
@@ -487,14 +516,14 @@
         heroTitle: "Apps pequeñas, <span class='accent'>hechas con cariño</span>",
         heroSub: "Un estudio de una sola persona que crea herramientas enfocadas para compartir, descargar, escanear y reproducir: sin excesos, sin desorden, solo lo que necesitas.",
         heroCta: "Explora las apps",
-        appsTitle: "Nuestras apps", appsSub: "Ocho apps, cada una haciendo muy bien una sola cosa.",
+        devLinksLabel: "Sigue al desarrollador", devLinksGp: "Google Play", devLinksAs: "App Store",
+        appsTitle: "Nuestras apps", appsSub: "Nueve apps, cada una haciendo muy bien una sola cosa.",
         connectTitle: "Mantente en contacto", connectSub: "Sigue al estudio y escríbenos cuando quieras.",
         soon: "Próximamente en App Store",
         footer: "© 2026 qifen · Hecho con cariño",
-        plannedTitle: "En preparación", plannedSub: "Seis herramientas locales más en camino. Sin cuentas, sin nube obligatoria.", plannedSoon: "En desarrollo",
+        plannedTitle: "En preparación", plannedSub: "Cinco herramientas locales más en camino. Sin cuentas, sin nube obligatoria.", plannedSoon: "En desarrollo",
         planned: {
           idoc: { tag: "Hojas, textos y PDF a mano", desc: "Ve y edita xls, xlsx, csv, docx, pptx, pdf y md con búsqueda de texto completo." },
-          ibook: { tag: "Estantería, lector y notas", desc: "Lee epub, txt, md, pdf y cbz sin conexión con lectura en voz alta y notas." },
           inote: { tag: "Notas privadas en tu equipo", desc: "Notas y tareas con etiquetas y búsqueda; locales y sin conexión." },
           icamera: { tag: "Captura, álbum y retoque", desc: "Dispara, explora el álbum, consulta el EXIF y recorta o gira, todo en el móvil." },
           imedia: { tag: "Corta, convierte y comprime", desc: "Recorta vídeo, convierte audio y comprime imágenes: tareas en cola, todo local." },
@@ -507,7 +536,8 @@
           idownload: { tag: "Descarga y comparte", desc: "Un gestor de descargas rápido con compartición en LAN integrada. Obtén archivos de la web y pásalos a cualquier dispositivo en segundos." },
           iscan: { tag: "Escanea todo", desc: "Escanea códigos QR y de barras al instante con tu cámara. Limpio, rápido y con muy pocos anuncios." },
           iplayer: { tag: "Vídeo, audio, PiP y local", desc: "Reproduce URLs y carpetas locales con PiP, fondo y reproducción automática." },
-          irecord: { tag: "Grabar, onda y reproducción", desc: "Graba con forma de onda y temporizador; reproduce a más velocidad en el móvil." }
+          irecord: { tag: "Grabar, onda y reproducción", desc: "Graba con forma de onda y temporizador; reproduce a más velocidad en el móvil." },
+          ibook: { tag: "Estantería, lector y notas", desc: "Lee epub, txt, md, pdf y cbz sin conexión con lectura en voz alta y notas." },
         },
       },
       fr: {
@@ -516,14 +546,14 @@
         heroTitle: "De petites apps, <span class='accent'>magnifiquement soignées</span>",
         heroSub: "Un studio solo qui crée des outils ciblés pour partager, télécharger, scanner et lire : sans superflu, sans désordre, juste ce qu'il vous faut.",
         heroCta: "Découvrir les apps",
-        appsTitle: "Nos apps", appsSub: "Huit apps, chacune excelant dans une seule chose.",
+        devLinksLabel: "Suivez le développeur", devLinksGp: "Google Play", devLinksAs: "App Store",
+        appsTitle: "Nos apps", appsSub: "Neuf apps, chacune excelant dans une seule chose.",
         connectTitle: "Restons en contact", connectSub: "Suivez le studio et contactez-nous à tout moment.",
         soon: "Bientôt sur l'App Store",
         footer: "© 2026 qifen · Fait avec soin",
-        plannedTitle: "En préparation", plannedSub: "Six nouveaux outils locaux arrivent. Sans compte, sans cloud obligatoire.", plannedSoon: "En développement",
+        plannedTitle: "En préparation", plannedSub: "Cinq nouveaux outils locaux arrivent. Sans compte, sans cloud obligatoire.", plannedSoon: "En développement",
         planned: {
           idoc: { tag: "Tableurs, docs et PDF", desc: "Consultez xls, xlsx, csv, docx, pptx, pdf et md, avec recherche plein texte." },
-          ibook: { tag: "Étagère, lecture et notes", desc: "Lisez epub, txt, md, pdf et cbz hors ligne avec lecture vocale, notes et suivi." },
           inote: { tag: "Notes privées sur l’appareil", desc: "Notes et tâches avec étiquettes et recherche ; locales et hors ligne." },
           icamera: { tag: "Capture, album, retouches", desc: "Prenez des photos, parcourez l'album, lisez les EXIF, recadrez ou pivotez." },
           imedia: { tag: "Couper, convertir, compresser", desc: "Coupez vidéo, convertissez audio, compressez images : tâches locales." },
@@ -536,7 +566,8 @@
           idownload: { tag: "Téléchargez et partagez", desc: "Un gestionnaire de téléchargement rapide avec partage LAN intégré. Récupérez des fichiers du web et transmettez-les à n'importe quel appareil en quelques secondes." },
           iscan: { tag: "Scannez tout", desc: "Scannez codes QR et codes-barres instantanément avec votre appareil photo. Propre, rapide et avec très peu de publicités." },
           iplayer: { tag: "Vidéo, audio, PiP & local", desc: "Lisez URL et dossiers locaux avec PiP, lecture en arrière-plan et enchaînement." },
-          irecord: { tag: "Enregistrer, onde, lecture", desc: "Enregistrez avec forme d'onde et minuteur ; réécoute à vitesse variable." }
+          irecord: { tag: "Enregistrer, onde, lecture", desc: "Enregistrez avec forme d'onde et minuteur ; réécoute à vitesse variable." },
+          ibook: { tag: "Étagère, lecture et notes", desc: "Lisez epub, txt, md, pdf et cbz hors ligne avec lecture vocale, notes et suivi." },
         },
       },
       de: {
@@ -545,14 +576,14 @@
         heroTitle: "Kleine Apps, <span class='accent'>mit Sorgfalt gemacht</span>",
         heroSub: "Ein Ein-Personen-Studio, das fokussierte Werkzeuge zum Teilen, Herunterladen, Scannen und Abspielen entwickelt — ohne Ballast, ohne Durcheinander, nur was du brauchst.",
         heroCta: "Apps entdecken",
-        appsTitle: "Unsere Apps", appsSub: "Acht Apps, jede macht eine Sache wirklich gut.",
+        devLinksLabel: "Folge dem Entwickler", devLinksGp: "Google Play", devLinksAs: "App Store",
+        appsTitle: "Unsere Apps", appsSub: "Neun Apps, jede macht eine Sache wirklich gut.",
         connectTitle: "Bleib in Kontakt", connectSub: "Folge dem Studio und schreib uns jederzeit.",
         soon: "Bald im App Store",
         footer: "© 2026 qifen · Mit Sorgfalt gemacht",
-        plannedTitle: "In Arbeit", plannedSub: "Sechs weitere lokale Tools in Vorbereitung. Ohne Konto, ohne Cloud-Pflicht.", plannedSoon: "In Entwicklung",
+        plannedTitle: "In Arbeit", plannedSub: "Fünf weitere lokale Tools in Vorbereitung. Ohne Konto, ohne Cloud-Pflicht.", plannedSoon: "In Entwicklung",
         planned: {
           idoc: { tag: "Tabellen, Docs, PDF", desc: "xls, xlsx, csv, docx, pptx, pdf und md ansehen und bearbeiten." },
-          ibook: { tag: "Regal, Lesen, Notizen", desc: "epub, txt, md, pdf und cbz offline lesen – mit Vorlesen und Notizen." },
           inote: { tag: "Notizen nur auf deinem Gerät", desc: "Notizen und Aufgaben mit Tags und Suche – lokal und offline nutzbar." },
           icamera: { tag: "Aufnahme, Album, Retusche", desc: "Fotografieren, Album durchsuchen, EXIF ansehen, zuschneiden oder drehen." },
           imedia: { tag: "Schneiden, wandeln, packen", desc: "Video schneiden, Audio umwandeln, Bilder komprimieren – Warteschlange, lokal." },
@@ -565,7 +596,8 @@
           idownload: { tag: "Herunterladen & teilen", desc: "Ein schneller Download-Manager mit integriertem LAN-Sharing. Hol dir Dateien aus dem Web und gib sie in Sekunden an jedes Gerät weiter." },
           iscan: { tag: "Alles scannen", desc: "Scanne QR-Codes und Barcodes sofort mit deiner Kamera. Sauber, schnell und erfreulich werbefrei." },
           iplayer: { tag: "Video, Audio, PiP & lokal", desc: "Videos und Audio aus URLs oder Ordnern, mit PiP und Auto-Weiterspielen." },
-          irecord: { tag: "Aufnahme, Welle, Wiedergabe", desc: "Aufnehmen mit Live-Wellenform und Timer, Wiedergabe mit variablem Tempo." }
+          irecord: { tag: "Aufnahme, Welle, Wiedergabe", desc: "Aufnehmen mit Live-Wellenform und Timer, Wiedergabe mit variablem Tempo." },
+          ibook: { tag: "Regal, Lesen, Notizen", desc: "epub, txt, md, pdf und cbz offline lesen – mit Vorlesen und Notizen." },
         },
       },
       ja: {
@@ -574,14 +606,14 @@
         heroTitle: "小さく、<span class='accent'>丁寧に</span>作られたアプリ",
         heroSub: "一人で運営するスタジオが、共有・ダウンロード・スキャン・再生のための道具を作っています。無駄も散らかりもなく、必要なものだけを。",
         heroCta: "アプリを見る",
-        appsTitle: "アプリ一覧", appsSub: "8 つのアプリ。それぞれが一つのことを極めています。",
+        devLinksLabel: "開発者をフォロー", devLinksGp: "Google Play", devLinksAs: "App Store",
+        appsTitle: "アプリ一覧", appsSub: "9 つのアプリ。それぞれが一つのことを極めています。",
         connectTitle: "つながりを", connectSub: "スタジオをフォローし、いつでもご連絡を。",
         soon: "App Store 近日公開",
         footer: "© 2026 qifen · 丁寧に作りました",
-        plannedTitle: "準備中", plannedSub: "ローカル完結のツールをさらに6本準備中。アカウント不要、クラウドは任意。", plannedSoon: "開発中",
+        plannedTitle: "準備中", plannedSub: "ローカル完結のツールをさらに5本準備中。アカウント不要、クラウドは任意。", plannedSoon: "開発中",
         planned: {
           idoc: { tag: "表計算・文書・PDF を手元に", desc: "xls・xlsx・csv・docx・pptx・pdf・md を表示・編集し、全文検索もできます。" },
-          ibook: { tag: "本棚・リーダー・メモを一体化", desc: "epub・txt・md・pdf・cbz をオフラインで。読み上げ、メモ、進捗にも対応。" },
           inote: { tag: "端末だけに残るノート", desc: "リッチテキストと ToDo のノート。タグ・検索に対応し、端末内に保存、オフラインでも使えます。" },
           icamera: { tag: "撮影・アルバム・簡単編集", desc: "撮影、アルバム閲覧、EXIF 表示、切り抜きや回転まで端末内で完結。" },
           imedia: { tag: "カット・変換・圧縮", desc: "動画のトリミング、音声変換、画像圧縮。タスクはキューで端末内処理。" },
@@ -594,7 +626,8 @@
           idownload: { tag: "ダウンロードと共有", desc: "高速なダウンロード管理に LAN 共有を内蔵。ウェブからファイルを取得し、数秒でどのデバイスへでも渡せます。" },
           iscan: { tag: "何でもスキャン", desc: "カメラで QR コードやバーコードを瞬時にスキャン。すっきり、素早く、広告はほとんどなし。" },
           iplayer: { tag: "動画・音声・PiP・ローカル", desc: "URL やローカルフォルダを再生。PiP、バックグラウンド、自動連続再生対応。" },
-          irecord: { tag: "録音・波形・再生", desc: "波形とタイマー付きで録音し、速度を変えて再生。すべて端末内で動作。" }
+          irecord: { tag: "録音・波形・再生", desc: "波形とタイマー付きで録音し、速度を変えて再生。すべて端末内で動作。" },
+          ibook: { tag: "本棚・リーダー・メモを一体化", desc: "epub・txt・md・pdf・cbz をオフラインで。読み上げ、メモ、進捗にも対応。" },
         },
       },
       ko: {
@@ -603,14 +636,14 @@
         heroTitle: "작고 <span class='accent'>아름답게</span> 만든 앱",
         heroSub: "혼자 운영하는 스튜디오가 공유·다운로드·스캔·재생을 위한 도구를 만듭니다. 군더더기 없이 필요한 것만, 깔끔하게.",
         heroCta: "앱 둘러보기",
-        appsTitle: "우리의 앱", appsSub: "여덟 가지 앱, 각각 한 가지를 아주 잘합니다.",
+        devLinksLabel: "개발자 팔로우", devLinksGp: "Google Play", devLinksAs: "App Store",
+        appsTitle: "우리의 앱", appsSub: "아홉 가지 앱, 각각 한 가지를 아주 잘합니다.",
         connectTitle: "연락하기", connectSub: "스튜디오를 팔로우하고 언제든 연락주세요.",
         soon: "App Store 곧 출시",
         footer: "© 2026 qifen · 정성껏 만들었습니다",
-        plannedTitle: "준비 중", plannedSub: "로컬 중심 도구 6종을 준비 중입니다. 계정 없이, 클라우드는 선택 사항.", plannedSoon: "개발 중",
+        plannedTitle: "준비 중", plannedSub: "로컬 중심 도구 5종을 준비 중입니다. 계정 없이, 클라우드는 선택 사항.", plannedSoon: "개발 중",
         planned: {
           idoc: { tag: "시트·문서·PDF를 손안에", desc: "xls·xlsx·csv·docx·pptx·pdf·md를 보고 편집하며 전체 검색을 지원합니다." },
-          ibook: { tag: "책장·리더·메모를 하나로", desc: "epub·txt·md·pdf·cbz를 오프라인으로. 읽어주기, 메모, 진행률 지원." },
           inote: { tag: "기기에만 저장되는 노트", desc: "리치 텍스트와 할 일 노트. 태그·검색 지원, 기기에만 저장되고 오프라인에서도 동작." },
           icamera: { tag: "촬영·앨범·간단 편집", desc: "촬영, 앨범 보기, EXIF 확인, 자르기와 회전까지 모두 기기 안에서." },
           imedia: { tag: "자르기·변환·압축", desc: "동영상 자르기, 오디오 변환, 이미지 압축. 작업은 대기열로 기기 안에서 처리합니다." },
@@ -623,7 +656,8 @@
           idownload: { tag: "다운로드 & 공유", desc: "빠른 다운로드 관리에 LAN 공유를 내장했습니다. 웹에서 파일을 받아 몇 초 만에 어떤 기기로든 보낼 수 있습니다." },
           iscan: { tag: "무엇이든 스캔", desc: "카메라로 QR 코드와 바코드를 즉시 스캔하세요. 깔끔하고 빠르며, 광고는 거의 없습니다." },
           iplayer: { tag: "동영상·오디오·PiP·로컬", desc: "URL과 로컬 폴더 재생, PiP·백그라운드·자동 이어재생 지원." },
-          irecord: { tag: "녹음·파형·재생", desc: "파형과 타이머로 녹음하고 배속으로 재생. 모두 기기 안에서 동작합니다." }
+          irecord: { tag: "녹음·파형·재생", desc: "파형과 타이머로 녹음하고 배속으로 재생. 모두 기기 안에서 동작합니다." },
+          ibook: { tag: "책장·리더·메모를 하나로", desc: "epub·txt·md·pdf·cbz를 오프라인으로. 읽어주기, 메모, 진행률 지원." },
         },
       },
       pt: {
@@ -632,14 +666,14 @@
         heroTitle: "Pequenos apps, <span class='accent'>feitos com capricho</span>",
         heroSub: "Um estúdio de uma só pessoa que cria ferramentas focadas para compartilhar, baixar, escanear e reproduzir: sem excessos, sem bagunça, só o que você precisa.",
         heroCta: "Explorar os apps",
-        appsTitle: "Nossos apps", appsSub: "Oito apps, cada um fazendo muito bem uma única coisa.",
+        devLinksLabel: "Siga o desenvolvedor", devLinksGp: "Google Play", devLinksAs: "App Store",
+        appsTitle: "Nossos apps", appsSub: "Nove apps, cada um fazendo muito bem uma única coisa.",
         connectTitle: "Fique por perto", connectSub: "Siga o estudio e fale conosco quando quiser.",
         soon: "Em breve na App Store",
         footer: "© 2026 qifen · Feito com capricho",
-        plannedTitle: "Em preparação", plannedSub: "Mais seis ferramentas locais a caminho. Sem contas, sem nuvem obrigatória.", plannedSoon: "Em desenvolvimento",
+        plannedTitle: "Em preparação", plannedSub: "Mais cinco ferramentas locais a caminho. Sem contas, sem nuvem obrigatória.", plannedSoon: "Em desenvolvimento",
         planned: {
           idoc: { tag: "Planilhas, textos e PDF", desc: "Veja e edite xls, xlsx, csv, docx, pptx, pdf e md com busca em texto completo." },
-          ibook: { tag: "Estante, leitor e notas", desc: "Leia epub, txt, md, pdf e cbz offline com leitura em voz alta e notas." },
           inote: { tag: "Notas privadas no aparelho", desc: "Notas em texto rico e tarefas com tags e busca; locais e funcionam offline." },
           icamera: { tag: "Captura, álbum e ajustes", desc: "Fotografe, veja o álbum, confira o EXIF e recorte ou gire — tudo no aparelho." },
           imedia: { tag: "Cortar, converter, comprimir", desc: "Corte vídeo, converta áudio e comprima imagens: tarefas em fila, tudo local." },
@@ -652,7 +686,8 @@
           idownload: { tag: "Baixe e compartilhe", desc: "Um gerenciador de downloads rápido com compartilhamento LAN integrado. Pegue arquivos da web e passe para qualquer dispositivo em segundos." },
           iscan: { tag: "Escaneie tudo", desc: "Escaneie QR codes e códigos de barras instantaneamente com sua câmera. Limpo, rápido e com bem poucos anúncios." },
           iplayer: { tag: "Vídeo, áudio, PiP e local", desc: "Reproduza URLs e pastas locais com PiP, fundo e reprodução automática." },
-          irecord: { tag: "Gravar, onda e reprodução", desc: "Grave com forma de onda e cronômetro; reproduza em velocidade no aparelho." }
+          irecord: { tag: "Gravar, onda e reprodução", desc: "Grave com forma de onda e cronômetro; reproduza em velocidade no aparelho." },
+          ibook: { tag: "Estante, leitor e notas", desc: "Leia epub, txt, md, pdf e cbz offline com leitura em voz alta e notas." },
         },
       },
       ru: {
@@ -661,14 +696,14 @@
         heroTitle: "Маленькие приложения, <span class='accent'>сделанные с душой</span>",
         heroSub: "Студия из одного человека создаёт сфокусированные инструменты для обмена, загрузки, сканирования и воспроизведения — без лишнего, без беспорядка, только то, что нужно.",
         heroCta: "Смотреть приложения",
-        appsTitle: "Наши приложения", appsSub: "Восемь приложений, каждое отлично делает одну вещь.",
+        devLinksLabel: "Подпишитесь на разработчика", devLinksGp: "Google Play", devLinksAs: "App Store",
+        appsTitle: "Наши приложения", appsSub: "Девять приложений, каждое отлично делает одну вещь.",
         connectTitle: "Оставайтесь на связи", connectSub: "Подпишитесь на студию и пишите нам в любое время.",
         soon: "Скоро в App Store",
         footer: "© 2026 qifen · Сделано с заботой",
-        plannedTitle: "В работе", plannedSub: "Ещё шесть локальных инструментов. Без аккаунтов и обязательного облака.", plannedSoon: "В разработке",
+        plannedTitle: "В работе", plannedSub: "Ещё пять локальных инструментов. Без аккаунтов и обязательного облака.", plannedSoon: "В разработке",
         planned: {
           idoc: { tag: "Таблицы, документы, PDF", desc: "Открывайте и правьте xls, xlsx, csv, docx, pptx, pdf и md с поиском." },
-          ibook: { tag: "Полка, чтение и заметки", desc: "Читайте epub, txt, md, pdf и cbz офлайн: вслух, заметки и прогресс." },
           inote: { tag: "Заметки только на устройстве", desc: "Заметки и задачи с метками и поиском; только на устройстве, работают офлайн." },
           icamera: { tag: "Съёмка, альбом, обработка", desc: "Снимайте, листайте альбом, смотрите EXIF, обрезайте и поворачивайте." },
           imedia: { tag: "Обрезка, конвертация, сжатие", desc: "Обрезайте видео, конвертируйте аудио, сжимайте фото: очередь, всё локально." },
@@ -681,7 +716,8 @@
           idownload: { tag: "Загрузка и обмен", desc: "Быстрый менеджер загрузок со встроенным обменом по LAN. Берите файлы из сети и передавайте на любое устройство за секунды." },
           iscan: { tag: "Сканируйте всё", desc: "Мгновенно сканируйте QR-коды и штрихкоды камерой. Чисто, быстро и с очень малым числом рекламы." },
           iplayer: { tag: "Видео, аудио, PiP и локально", desc: "Видео и аудио из URL и папок: PiP, фон и автопереход к следующему." },
-          irecord: { tag: "Запись, волна, воспроизведение", desc: "Записывайте с живой волной и таймером; прослушивайте на разной скорости." }
+          irecord: { tag: "Запись, волна, воспроизведение", desc: "Записывайте с живой волной и таймером; прослушивайте на разной скорости." },
+          ibook: { tag: "Полка, чтение и заметки", desc: "Читайте epub, txt, md, pdf и cbz офлайн: вслух, заметки и прогресс." }
         },
       }
     };
@@ -702,7 +738,8 @@
       { id: "idevice", name: "iDevice", c1: "#20BFA9", c2: "#0E8C7C", icon: "images/idevice.png", gp: "https://play.google.com/store/apps/details?id=site.qifen.idevice", as: null },
       { id: "ispeed", name: "iSpeed", c1: "#22C55E", c2: "#15803D", icon: "images/ispeed.png", gp: "https://play.google.com/store/apps/details?id=site.qifen.ispeed", as: "https://apps.apple.com/app/id6831974537" },
       { id: "irecord", name: "iRecord", c1: "#EF4444", c2: "#B91C1C", icon: "images/irecord.png", gp: "https://play.google.com/store/apps/details?id=site.qifen.irecord", as: "https://apps.apple.com/app/id6831974047" },
-      { id: "izip", name: "iZip", c1: "#F5A524", c2: "#E0662B", icon: "images/izip.png", gp: "https://play.google.com/store/apps/details?id=site.qifen.izip", as: "https://apps.apple.com/us/app/izip-zip-unzip-archive/id6831973897" }
+      { id: "izip", name: "iZip", c1: "#F5A524", c2: "#E0662B", icon: "images/izip.png", gp: "https://play.google.com/store/apps/details?id=site.qifen.izip", as: "https://apps.apple.com/us/app/izip-zip-unzip-archive/id6831973897" },
+      { id: "ibook", name: "iBook", c1: "#A855F7", c2: "#6D28D9", icon: "images/ibook.png", gp: null, as: "https://apps.apple.com/us/app/ibook-local-ebook-reader/id6831974272" }
     ];
 
     const GLYPH = {
@@ -725,7 +762,6 @@
 /* planned apps: no store links yet -> Coming soon card */
     const PLANNED = [
       { id: 'idoc', name: 'iDoc', c1: '#3B82F6', c2: '#1D4ED8', icon: 'images/idoc.png' },
-      { id: 'ibook', name: 'iBook', c1: '#A855F7', c2: '#6D28D9', icon: 'images/ibook.png' },
       { id: 'inote', name: 'iNote', c1: '#FACC15', c2: '#F97316', icon: 'images/inote.png' },
       { id: 'icamera', name: 'iCamera', c1: '#EC4899', c2: '#BE185D', icon: 'images/icamera.png' },
       { id: 'imedia', name: 'iMedia', c1: '#6366F1', c2: '#4F46E5', icon: 'images/imedia.png' },
@@ -790,9 +826,10 @@
           (d.planned && d.planned[a.id]) ||
           I18N.en.apps[a.id] || { tag: "", desc: "" };
         const note = info.note ? "<div class='app-note'>" + info.note + "</div>" : "";
-        const stores = a.as
-          ? badgeGP(a.gp) + badgeAS(a.as)
-          : badgeGP(a.gp) + badgeSoon(d.soon);
+        // 每个商店独立判断：gp/as 缺失时不出徽标，避免 href="null" 坏链；
+        // 完全没有 App Store 版时才显示 "Coming soon to App Store"。
+        const stores = (a.gp ? badgeGP(a.gp) : "") +
+          (a.as ? badgeAS(a.as) : badgeSoon(d.soon));
         const iconHtml = a.icon
           ? "<img src='" + a.icon + "' alt='" + a.name + " app icon' loading='lazy' />"
           : GLYPH[a.id];
