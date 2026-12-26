@@ -22,7 +22,7 @@
 ## 页面结构（2026-11-06）
 
 1. Hero — 底部 `.dev-links` 两个开发者主页入口：Google Play 开发者页 `https://play.google.com/store/apps/dev?id=9043042089049457697`、App Store 开发者页 `https://apps.apple.com/us/developer/id6797698488`，文案键 `devLinksLabel` / `devLinksGp` / `devLinksAs`（覆盖 10 种语言）。
-2. **Our Apps** — 已上架 9 个（iShare / iDownload / iScan / iPlayer / iDevice / iSpeed / iRecord / iZip / iBook），带 Google Play / App Store 徽标。双端上架的 app（iDownload / iScan / iPlayer / iSpeed / iRecord / iZip）同时显示两个徽标；仅有 Android 版的 app（iShare / iDevice）显示 Google Play 徽标 + "Coming soon to App Store"；仅有 iOS 版的 app（iBook）`gp: null`，只显示 App Store 徽标。渲染逻辑按 `gp` / `as` 各自独立判断，避免 `href="null"` 坏链。
+2. **Our Apps** — 已上架 9 个（iShare / iDownload / iScan / iPlayer / iDevice / iSpeed / iRecord / iZip / iBook），带 Google Play / App Store 徽标。双端上架的 app（iDownload / iScan / iPlayer / iSpeed / iRecord / iZip / iBook）同时显示两个徽标；仅有 Android 版的 app（iShare / iDevice）显示 Google Play 徽标 + "Coming soon to App Store"。渲染逻辑按 `gp` / `as` 各自独立判断，避免 `href="null"` 坏链。
 3. **In the works** — 规划中 5 个本地工具，用 `badgeSoon` 显示「开发中」，**不生成假的商店链接**：
    `iDoc · iNote · iCamera · iMedia · iCast`
    卡片数据来自 `PLANNED` 数组；文案在 `I18N.<lang>.planned`（en / zh_Hans / zh_Hant 完整，其余语言回退英文），
